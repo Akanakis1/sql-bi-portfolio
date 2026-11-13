@@ -1,0 +1,6 @@
+price_change_bucket,product_months,avg_price_change_pct,avg_excess_units_change_pct
+1: price down 10% or more,4253,-22.5,73.7
+2: price down 2% to 10%,6445,-5.4,26.6
+3: price within 2%,7777,0.0,0.9
+4: price up 2% to 10%,6800,5.4,-22.6
+5: price up 10% or more,5212,33.9,-64.7
